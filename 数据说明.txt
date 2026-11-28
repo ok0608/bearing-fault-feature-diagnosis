@@ -1,0 +1,8 @@
+数据来源：Case Western Reserve University Bearing Data Center（CWRU）。
+本次使用上传的 97.mat、105.mat、118.mat、130.mat 四个原始文件。
+97.mat：正常轴承；原始驱动端信号采样频率 48 kHz，程序降采样至 12 kHz。
+105.mat：内圈单点故障，0.007 in，0 HP，约 1797 rpm，12 kHz。
+118.mat：滚动体单点故障，0.007 in，0 HP，约 1797 rpm，12 kHz。
+130.mat：外圈单点故障（6:00位置），0.007 in，0 HP，约 1797 rpm，12 kHz。
+变量 DE_time 表示驱动端加速度振动信号，RPM 表示测试转速。
+原始数据未作人工篡改；整理特征表由 src/pipeline.py 生成。

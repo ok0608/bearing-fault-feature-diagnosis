@@ -1,0 +1,9 @@
+数据来源：Case Western Reserve University Bearing Data Center
+官方入口：https://engineering.case.edu/bearingdatacenter/download-data-file
+本次实验使用用户提供的97.mat、105.mat、118.mat、130.mat文件。
+文件编号与工况对应关系参照CWRU数据集记录表及公开基准研究：
+- 97：正常，0 HP，约1797 rpm，48 kHz驱动端基线记录；
+- 105：内圈故障，0.007 in，0 HP，约1797 rpm，12 kHz；
+- 118：滚动体故障，0.007 in，0 HP，约1797 rpm，12 kHz；
+- 130：外圈故障，0.007 in，0 HP，约1797 rpm，12 kHz。
+本项目不主张跨负载、跨设备或跨独立记录泛化能力。

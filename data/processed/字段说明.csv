@@ -1,0 +1,6 @@
+﻿字段,含义
+file_id,原始MAT文件编号
+class_id,类别编码（0正常、1内圈、2滚动体、3外圈）
+class_name,类别中文名称
+window_index,文件内窗口序号
+sampling_rate_hz,统一采样频率（Hz）
