@@ -1,0 +1,20 @@
+{
+  "dataset": "CWRU 12kHz Drive End bearing fault data; user supplied records 97,105,118,130",
+  "sampling_rate_hz_after_resampling": 12000,
+  "normal_file_original_sampling_rate_hz": 48000,
+  "fault_files_original_sampling_rate_hz": 12000,
+  "normal_resampling": "scipy.signal.resample_poly(x,1,4)",
+  "window_length_samples": 1024,
+  "window_duration_seconds": 0.08533333333333333,
+  "overlap_samples": 0,
+  "split": "within each single record, chronological first 70% windows train, final 30% test",
+  "random_state_for_mutual_information": 42,
+  "selected_features": 8,
+  "pca_variance_threshold": 0.95,
+  "svm": {
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": "scale"
+  },
+  "limitations": "one record per class; one operating load (0 HP); 0.007 inch seeded faults; no cross-load or cross-record generalization claim"
+}
